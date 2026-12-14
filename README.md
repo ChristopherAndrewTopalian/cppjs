@@ -14,11 +14,11 @@ A single-header C++ library bringing familiar JavaScript syntax (console.log, Ma
 
 ## Quick Start
 
-1. Download `include/cppjs.h` into your project folder.
+1. Download `include/cppjs.hpp` into your project folder.
 2. Include it at the top of your `.cpp` file and start writing:
 
 ```cpp
-#include "include/cppjs.h"
+#include "include/cppjs.hpp"
 
 int main()
 {
@@ -37,7 +37,7 @@ int main()
 
 ---
 
-## Included Functions & Objects (`cppjs.h`)
+## Included Functions & Objects (`cppjs.hpp`)
 
 | JavaScript-Style Syntax | Description |
 | --- | --- |
@@ -62,7 +62,7 @@ int main()
 2. Extract the ZIP archive to your computer.
 3. Open any `.cpp` file inside the `tutorials/` folder in Visual Studio, VS Code, or any standard C++ compiler (`g++`, `clang++`, MSVC) and run it.
 
-Each tutorial uses a relative include (`#include "../../include/cppjs.h"`), so every lesson compiles out of the box with zero extra include-path setup.
+Each tutorial uses a relative include (`#include "../../include/cppjs.hpp"`), so every lesson compiles out of the box with zero extra include-path setup.
 
 ---
 
