@@ -14,6 +14,15 @@ int main()
     return 0;
 }
 
+// g++ math_ceil.cpp -o our_test.exe
+
+/*
+Math.ceil(4.1):  5
+Math.ceil(-4.9): -4
+
+Press Enter to Exit
+*/
+
 //----//
 
 // Dedicated to God the Father

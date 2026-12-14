@@ -10,6 +10,14 @@ int main()
     return 0;
 }
 
+// g++ getDate.cpp -o our_test.exe
+
+/*
+Today's Date: 12/14/2026
+
+Press Enter to Exit
+*/
+
 //----//
 
 // Dedicated to God the Father

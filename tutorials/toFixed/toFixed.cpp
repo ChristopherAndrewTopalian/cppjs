@@ -4,12 +4,20 @@
 
 int main()
 {
-    double price = 19.9876;
+    double price = 17.9876;
     console.log("Formatted:", toFixed(price, 2));
 
     pause();
     return 0;
 }
+
+// g++ toFixed.cpp -o our_test.exe
+
+/*
+Formatted: 17.99
+
+Press Enter to Exit
+*/
 
 //----//
 

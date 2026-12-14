@@ -11,6 +11,15 @@ int main()
     return 0;
 }
 
+// g++ prompt.cpp -o our_test.exe
+
+/*
+Enter your name: Christopher
+Welcome, Christopher
+
+Press Enter to Exit
+*/
+
 //----//
 
 // Dedicated to God the Father

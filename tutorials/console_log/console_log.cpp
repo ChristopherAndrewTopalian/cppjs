@@ -11,6 +11,15 @@ int main()
     return 0;
 }
 
+// g++ console_log.cpp -o our_test.exe
+
+/*
+Hi
+Score: 100
+
+Press Enter to Exit
+*/
+
 //----//
 
 // Dedicated to God the Father

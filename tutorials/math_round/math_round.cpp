@@ -16,6 +16,16 @@ int main()
     return 0;
 }
 
+// g++ math_round.cpp -o our_test.exe
+
+/*
+Math.round(4.4): 4
+Math.round(4.5): 5
+Math.round(4.8): 5
+
+Press Enter to Exit
+*/
+
 //----//
 
 // Dedicated to God the Father

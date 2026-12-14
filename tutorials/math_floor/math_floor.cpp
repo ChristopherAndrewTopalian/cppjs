@@ -14,6 +14,15 @@ int main()
     return 0;
 }
 
+// g++ math_floor.cpp -o our_test.exe
+
+/*
+Math.floor(4.9):  4
+Math.floor(-4.1): -5
+
+Press Enter to Exit
+*/
+
 //----//
 
 // Dedicated to God the Father

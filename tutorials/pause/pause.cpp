@@ -10,6 +10,14 @@ int main()
     return 0;
 }
 
+// g++ pause.cpp -o our_test.exe
+
+/*
+The window will stay open until you press Enter.
+
+Press Enter to Exit
+*/
+
 //----//
 
 // Dedicated to God the Father
