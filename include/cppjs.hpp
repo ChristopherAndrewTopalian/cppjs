@@ -34,11 +34,34 @@ struct Console
 static Console console;
 
 // --- Math ---
+// --- Math ---
 struct JSMath
 {
+    static constexpr double PI = 3.14159265358979323846;
+
+    double abs(double x)   { return std::abs(x); }
     double floor(double x) { return std::floor(x); }
     double ceil(double x)  { return std::ceil(x); }
     double round(double x) { return std::round(x); }
+    double trunc(double x) { return std::trunc(x); }
+    double sqrt(double x)  { return std::sqrt(x); }
+    double pow(double base, double exponent) { return std::pow(base, exponent); }
+
+    double min(double a, double b) { return (a < b) ? a : b; }
+
+    template <typename... Args>
+    double min(double first, double second, Args... rest)
+    {
+        return min(min(first, second), rest...);
+    }
+
+    double max(double a, double b) { return (a > b) ? a : b; }
+
+    template <typename... Args>
+    double max(double first, double second, Args... rest)
+    {
+        return max(max(first, second), rest...);
+    }
 
     // Returns a random decimal between 0.0 (inclusive) and 1.0 (exclusive), just like JS
     double random()
