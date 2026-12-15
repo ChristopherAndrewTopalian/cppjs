@@ -8,6 +8,8 @@
 #include <cmath>
 #include <random>
 #include <limits>
+#include <algorithm>
+#include <cctype>
 
 // --- console.log(...) ---
 struct Console
@@ -17,10 +19,22 @@ struct Console
         std::cout << "\n";
     }
 
+    void log(bool value)
+    {
+        std::cout << (value ? "true" : "false") << "\n";
+    }
+
     template <typename T>
     void log(const T& value)
     {
         std::cout << value << "\n";
+    }
+
+    template <typename... Args>
+    void log(bool first, const Args&... rest)
+    {
+        std::cout << (first ? "true" : "false") << " ";
+        log(rest...);
     }
 
     template <typename T, typename... Args>
@@ -33,7 +47,6 @@ struct Console
 
 static Console console;
 
-// --- Math ---
 // --- Math ---
 struct JSMath
 {
@@ -164,6 +177,66 @@ inline void pause()
 {
     std::cout << "\nPress Enter to Exit";
     std::cin.get();
+}
+
+// --- String Helpers ---
+inline std::string toUpperCase(const std::string& str)
+{
+    std::string result = str;
+    std::transform(result.begin(), result.end(), result.begin(),
+        [](unsigned char c) { return static_cast<char>(std::toupper(c)); });
+    return result;
+}
+
+inline std::string toLowerCase(const std::string& str)
+{
+    std::string result = str;
+    std::transform(result.begin(), result.end(), result.begin(),
+        [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
+    return result;
+}
+
+inline std::string trim(const std::string& str)
+{
+    std::size_t start = 0;
+    while (start < str.size() && std::isspace(static_cast<unsigned char>(str[start])))
+    {
+        ++start;
+    }
+
+    if (start == str.size())
+    {
+        return "";
+    }
+
+    std::size_t end = str.size() - 1;
+    while (end > start && std::isspace(static_cast<unsigned char>(str[end])))
+    {
+        --end;
+    }
+
+    return str.substr(start, end - start + 1);
+}
+
+inline bool includes(const std::string& str, const std::string& search)
+{
+    return str.find(search) != std::string::npos;
+}
+
+inline std::string replace(const std::string& str, const std::string& oldText, const std::string& newText)
+{
+    if (oldText.empty())
+    {
+        return str;
+    }
+
+    std::string result = str;
+    std::size_t pos = result.find(oldText);
+    if (pos != std::string::npos)
+    {
+        result.replace(pos, oldText.length(), newText);
+    }
+    return result;
 }
 
 //----//
