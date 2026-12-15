@@ -1,4 +1,4 @@
-# cppjs v0.1.0
+# cppjs v0.1.1
 C++ sure is easier when it looks like JavaScript. Thus, cppjs! We get to write code that looks like JavaScript but it's actually C++!
 A single-header C++ library bringing familiar JavaScript syntax (console.log, Math, Date, prompt, toFixed) to native C++ for fast, readable learning.
 
